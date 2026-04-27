@@ -1,0 +1,17 @@
+site:
+  title: My Docs Site
+  start_page: docs::index.adoc
+
+content:
+  sources:
+    - url: .
+      branches: HEAD
+
+ui:
+  bundle:
+    url: https://github.com/antora/antora-ui-default/releases/latest/download/ui-bundle.zip
+    snapshot: true
+
+asciidoc:
+  extensions:
+    - asciidoctor-plantuml

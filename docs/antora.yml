@@ -1,0 +1,6 @@
+name: docs
+title: My Documentation
+version: 1.0
+nav:
+
+* modules/ROOT/nav.adoc

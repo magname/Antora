@@ -1,0 +1,18 @@
+= Welcome to My Docs
+
+This is my first Antora site.
+
+== Diagram Example
+
+## [plantuml]
+
+@startuml
+Alice -> Bob: Hello
+Bob -> Alice: Hi!
+@enduml
+
+-------
+
+## [plantuml, target=example, format=svg]
+
+include::../assets/diagrams/example.puml[]

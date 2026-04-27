@@ -15,4 +15,4 @@ Bob -> Alice: Hi!
 
 ## [plantuml, target=example, format=svg]
 
-include::../assets/diagrams/example.puml[]
+plantuml::../assets/diagrams/example.puml[format=svg]
